@@ -1,4 +1,4 @@
-FROM node:24-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54
+FROM node:26-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389
 
 # Install dependencies to run Chrome.
 # Ref: https://pptr.dev/troubleshooting#chrome-doesnt-launch-on-linux
