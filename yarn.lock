@@ -816,10 +816,15 @@ charenc@0.0.2:
   resolved "https://registry.yarnpkg.com/charenc/-/charenc-0.0.2.tgz#c0a1d2f3a7092e03774bfa83f14c0fc5790a8667"
   integrity sha512-yrLQ/yVUFXkzg7EDQsPieE/53+0RlaWTs+wBrvW36cyilJ2SaDWfl4Yj7MtLTXleV9uEKefbAGUPv2/iWSooRA==
 
-check-ends-with-period@^3.0.1, check-ends-with-period@^3.0.2:
+check-ends-with-period@^3.0.2:
   version "3.0.3"
   resolved "https://registry.yarnpkg.com/check-ends-with-period/-/check-ends-with-period-3.0.3.tgz#40316a8e0f7a1def43e74a3db12fb28a487bd520"
   integrity sha512-gh80mjswYl/WlVvqZ60DU6z9vbTzqE6Iia5OlQ2zKivqf/wGWK8IT50pKnwvc0YAFrC88I7EuomD9PYog5QlLQ==
+
+check-ends-with-period@^4.0.0:
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/check-ends-with-period/-/check-ends-with-period-4.0.0.tgz#906bc7aa120675ecd06d714bab2d2ed585ffcd00"
+  integrity sha512-pzXVf/wcdJ5kRKUKtA++YkEYFmC5TWMvvjlwHFKo7jQ4kEwpA/Cpxe8iNZYUXBybIsy1vtWQ5Ztvfag2F+/8Tg==
 
 chokidar@^3.5.2:
   version "3.6.0"
@@ -4090,12 +4095,12 @@ textlint-rule-no-zero-width-spaces@^1.0.2:
   resolved "https://registry.yarnpkg.com/textlint-rule-no-zero-width-spaces/-/textlint-rule-no-zero-width-spaces-1.0.2.tgz#9d32a5ef8874e45b3c2ab0eff19a61f6aac14b99"
   integrity sha512-COHfv3SP9DfsjdNrbHQxqzalB5viq5C7KwovGJ7c7kUFw2FMCOh2ajxn37Sgr45X239ebax4sEi2AC5vFR2uhw==
 
-textlint-rule-period-in-list-item@^1.0.0:
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/textlint-rule-period-in-list-item/-/textlint-rule-period-in-list-item-1.0.1.tgz#4439b70377206ee976449bf2c8c3d670861c49f5"
-  integrity sha512-dNPa4WzePcgsz8A+CxFGQgKNZCEvjjwMCu3DFcpYB4eKuhcSISEiS/mvEO42oGAALJluYdYVZxN3yMD6XzkLBA==
+textlint-rule-period-in-list-item@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/textlint-rule-period-in-list-item/-/textlint-rule-period-in-list-item-2.0.0.tgz#a85188df3abeeacdda797d7dbed4069cb769c26a"
+  integrity sha512-dnA6LMym/FhdfGYB8E/HRxrov4izE2AfsVGt+/SEfDTvpVpwsivGlcq/3AH83fUdA4feI2Eq74/J3hdHQkW2EA==
   dependencies:
-    check-ends-with-period "^3.0.1"
+    check-ends-with-period "^4.0.0"
 
 textlint-rule-prefer-tari-tari@^1.0.3:
   version "1.0.3"
